@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <listeners>
+    <listener class-name="listners.ExtentTestNGListener"/>
+  </listeners>
+  <test thread-count="5" name="Tests(failed)">
+    <classes>
+      <class name="testcases.testCheckOut">
+        <methods>
+          <include name="testMandatoryFieldsValidation"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+          <include name="testCheckoutCompletion"/>
+          <include name="testValidCheckoutNavigatesToOverview"/>
+        </methods>
+      </class> <!-- testcases.testCheckOut -->
+      <class name="testcases.testCart">
+        <methods>
+          <include name="testCartPageUrl"/>
+          <include name="setup"/>
+          <include name="teardown"/>
+          <include name="testContinueShoppingButton"/>
+          <include name="testCheckOutButton"/>
+          <include name="testRemoveProduct"/>
+        </methods>
+      </class> <!-- testcases.testCart -->
+      <class name="testcases.testProducts">
+        <methods>
+          <include name="setup"/>
+          <include name="teardown"/>
+          <include name="testProductDetails"/>
+          <include name="testAddSingleProduct"/>
+          <include name="testAddMultipleProducts"/>
+        </methods>
+      </class> <!-- testcases.testProducts -->
+    </classes>
+  </test> <!-- Tests(failed) -->
+</suite> <!-- Failed suite [Suite] -->
