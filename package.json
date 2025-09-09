@@ -1,0 +1,25 @@
+{
+  "name": "saucedemoautomation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+  "test": "cucumber-js src/test/resources/features/**/*.feature --require step_definitions/**/*.js"
+}
+
+,
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/RamanaRamagalla/SauceDemoAutomationRep.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RamanaRamagalla/SauceDemoAutomationRep/issues"
+  },
+  "homepage": "https://github.com/RamanaRamagalla/SauceDemoAutomationRep#readme",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0"
+  }
+}
